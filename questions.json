@@ -241,6 +241,107 @@
               "why": "High power with low interest calls for keeping them satisfied. High power with high interest calls for close engagement."
             }
           ]
+        },
+        {
+          "label": "Charter, team and project selection",
+          "items": [
+            {
+              "id": "D19",
+              "stem": "What is the main purpose of a project charter?",
+              "options": [
+                "To list every step of the process in detail",
+                "To authorise the project and fix the problem statement, goal, scope and team",
+                "To replace the control plan at the end of the project",
+                "To record the results of the measurement system study"
+              ],
+              "answer": 1,
+              "why": "The charter is the project's contract: it authorises the work and states the problem, goal, scope, team and expected benefit. The detailed process steps come later in the process map."
+            },
+            {
+              "id": "D20",
+              "stem": "SIPOC is an acronym for which five elements?",
+              "options": [
+                "Suppliers, Inputs, Process, Outputs, Customers",
+                "System, Input, Plan, Output, Control",
+                "Suppliers, Inspections, Products, Operations, Costs",
+                "Source, Idea, Plan, Output, Change"
+              ],
+              "answer": 0,
+              "why": "SIPOC maps a process at a high level from the supplier of the inputs through the process to the outputs and the customers who receive them."
+            },
+            {
+              "id": "D21",
+              "stem": "A critical-to-quality (CTQ) characteristic is best described as:",
+              "options": [
+                "Any measurement the team finds easy to collect",
+                "A specification the design engineer wrote alone",
+                "A customer need translated into a measurable requirement",
+                "The internal cost target for the project"
+              ],
+              "answer": 2,
+              "why": "CTQs come from the voice of the customer and must be measurable with a clear target and specification, so the team can tell whether the process meets the need."
+            },
+            {
+              "id": "D22",
+              "stem": "Which is the strongest problem statement?",
+              "options": [
+                "Quality on the paint line is poor and everyone knows it",
+                "The paint line produced 4.2% rework in Q4 against a 1.0% target, costing 310 hours of rework",
+                "We need to improve the paint line as soon as possible",
+                "Customers have complained about paint several times"
+              ],
+              "answer": 1,
+              "why": "A good problem statement is specific, measurable, time-bound and states the gap against a target without naming a cause or a solution."
+            },
+            {
+              "id": "D23",
+              "stem": "In the forming-storming-norming-performing model, in which stage do members most often argue about roles and approach?",
+              "options": [
+                "Forming",
+                "Norming",
+                "Storming",
+                "Performing"
+              ],
+              "answer": 2,
+              "why": "Storming is the stage where differences about roles, methods and priorities surface. Handling it openly is what lets the team reach norming."
+            },
+            {
+              "id": "D24",
+              "stem": "Which of these is an internal failure cost in the cost of poor quality?",
+              "options": [
+                "Preventive maintenance on the line",
+                "Rework of units found defective before shipment",
+                "Customer warranty claims",
+                "Operator training"
+              ],
+              "answer": 1,
+              "why": "Internal failure costs are found before the customer sees the product: scrap, rework and re-inspection. Warranty is an external failure cost; prevention and training are prevention costs."
+            },
+            {
+              "id": "D25",
+              "stem": "The main purpose of a stakeholder analysis is to:",
+              "options": [
+                "Decide who is allowed to attend team meetings",
+                "Rank team members by seniority",
+                "Replace the communication plan with a single email",
+                "Identify who affects and is affected by the project and plan how to engage them"
+              ],
+              "answer": 3,
+              "why": "Stakeholder analysis maps influence and interest so the team knows who needs what information, when, and whose support the project depends on."
+            },
+            {
+              "id": "D26",
+              "stem": "A deployment flowchart differs from a simple top-down flowchart because it also shows:",
+              "options": [
+                "The cost of each step",
+                "Who performs each step, using swimlanes",
+                "The statistical variation of each step",
+                "The customer's specification for each step"
+              ],
+              "answer": 1,
+              "why": "A deployment (swimlane) flowchart assigns each step to the person or function that performs it, which exposes handoffs, delays and unclear ownership."
+            }
+          ]
         }
       ]
     },
@@ -548,6 +649,155 @@
               ],
               "answer": 2,
               "why": "Z equals (62 minus 50) divided by 4, which is 3. That is a 3-sigma value."
+            }
+          ]
+        },
+        {
+          "label": "Sampling, MSA and statistics in practice",
+          "items": [
+            {
+              "id": "M25",
+              "stem": "Order of finish in a race is measured on which scale?",
+              "options": [
+                "Nominal",
+                "Interval",
+                "Ordinal",
+                "Ratio"
+              ],
+              "answer": 2,
+              "why": "Order of finish ranks the runners but the gaps between places are not equal, so the scale is ordinal."
+            },
+            {
+              "id": "M26",
+              "stem": "A gauge R&R study estimates:",
+              "options": [
+                "Repeatability and reproducibility of the measurement system",
+                "The process capability",
+                "The customer's specification limits",
+                "The cost of inspection"
+              ],
+              "answer": 0,
+              "why": "Repeatability is variation when one appraiser measures the same part twice; reproducibility is variation between appraisers. Together they show how much of the observed variation is the gauge."
+            },
+            {
+              "id": "M27",
+              "stem": "What is the common rule for measurement resolution?",
+              "options": [
+                "The gauge should read to at least twice the tolerance",
+                "The gauge should read to the nearest whole unit",
+                "The gauge should resolve to about one tenth of the process variation or tolerance",
+                "Resolution does not matter if the gauge is calibrated"
+              ],
+              "answer": 2,
+              "why": "A gauge that cannot resolve a tenth of the variation adds rounding error to every reading and hides real changes in the process."
+            },
+            {
+              "id": "M28",
+              "stem": "Attribute agreement analysis is the right study when:",
+              "options": [
+                "The output is a continuous measurement in millimetres",
+                "Appraisers judge parts as pass or fail",
+                "The process has never been measured",
+                "The gauge has just been calibrated"
+              ],
+              "answer": 1,
+              "why": "Attribute agreement analysis checks how consistently appraisers classify the same parts, and whether they agree with the known standard. Kappa and agreement percentages summarise it."
+            },
+            {
+              "id": "M29",
+              "stem": "The interquartile range covers what share of the data?",
+              "options": [
+                "The middle 25%",
+                "The middle 95%",
+                "The middle 50%",
+                "All of the data except the outliers"
+              ],
+              "answer": 2,
+              "why": "The interquartile range runs from the 25th to the 75th percentile, so it holds the middle half of the observations and ignores the extreme tails."
+            },
+            {
+              "id": "M30",
+              "stem": "A sample has a variance of 25. What is its standard deviation?",
+              "options": [
+                "25",
+                "5",
+                "625",
+                "2.5"
+              ],
+              "answer": 1,
+              "why": "The standard deviation is the square root of the variance, so the square root of 25 is 5."
+            },
+            {
+              "id": "M31",
+              "stem": "Rational subgrouping in a control chart means:",
+              "options": [
+                "Choosing a random sample from the whole week",
+                "Mixing parts from different machines in each subgroup",
+                "Taking a sample only when the process looks bad",
+                "Forming subgroups of units produced under the same conditions, close together in time"
+              ],
+              "answer": 3,
+              "why": "Subgroups should be as alike as possible inside themselves, so the within-subgroup variation reflects short-term, common-cause variation and shifts between subgroups stand out."
+            },
+            {
+              "id": "M32",
+              "stem": "A histogram with a long tail to the right most likely shows:",
+              "options": [
+                "A process centred on target",
+                "A few unusually large values pulling the tail",
+                "A perfect normal distribution",
+                "A measurement system with too much resolution"
+              ],
+              "answer": 1,
+              "why": "A right-skewed histogram has a tail of large values. Common causes are a natural lower bound, a mix of processes, or a few special-cause large readings."
+            },
+            {
+              "id": "M33",
+              "stem": "'Number of scratches per painted panel' is best treated as which data type?",
+              "options": [
+                "Continuous variable data",
+                "Nominal data",
+                "Discrete count data",
+                "Ordinal data"
+              ],
+              "answer": 2,
+              "why": "Counts of defects per unit are discrete data, usually modelled with the Poisson distribution and charted with a c or u chart."
+            },
+            {
+              "id": "M34",
+              "stem": "Cohen's kappa in an MSA study measures:",
+              "options": [
+                "Agreement between appraisers after allowing for agreement by chance",
+                "The average of the measurements",
+                "The spread of the gauge",
+                "The number of parts in the study"
+              ],
+              "answer": 0,
+              "why": "Two appraisers can agree often simply by both passing most parts. Kappa corrects for that chance agreement, so a high kappa means real agreement."
+            },
+            {
+              "id": "M35",
+              "stem": "A gauge with good repeatability but poor reproducibility shows that:",
+              "options": [
+                "The gauge is broken",
+                "The parts chosen were too similar",
+                "The same appraiser gets consistent results, but different appraisers get different results",
+                "The specification limits are wrong"
+              ],
+              "answer": 2,
+              "why": "Repeatability is the same appraiser repeating a measurement; reproducibility is the difference between appraisers. Good repeatability with poor reproducibility points at appraiser technique or training."
+            },
+            {
+              "id": "M36",
+              "stem": "Which of these is variable (continuous) data?",
+              "options": [
+                "Pass or fail on a visual check",
+                "Cycle time measured in seconds",
+                "Number of complaints per month",
+                "Machine number"
+              ],
+              "answer": 1,
+              "why": "Cycle time is measured on a continuous scale, so it is variable data and supports averages, standard deviations and Xbar charts."
             }
           ]
         }
@@ -907,6 +1157,179 @@
               "why": "The scale runs from 1, almost certain to be caught, to 10, no known control. High detection scores are bad."
             }
           ]
+        },
+        {
+          "label": "Testing, regression and root cause in practice",
+          "items": [
+            {
+              "id": "A29",
+              "stem": "A p-value is:",
+              "options": [
+                "The probability that the null hypothesis is true",
+                "The probability that the alternative hypothesis is true",
+                "The probability of a result at least as extreme as the one observed, if the null hypothesis were true",
+                "The chance that the experiment was done correctly"
+              ],
+              "answer": 2,
+              "why": "The p-value is computed assuming the null hypothesis holds. A small p-value means the observed result would be unlikely under that assumption, so the null is questioned."
+            },
+            {
+              "id": "A30",
+              "stem": "A Type I error in hypothesis testing is:",
+              "options": [
+                "Rejecting a true null hypothesis",
+                "Failing to reject a false null hypothesis",
+                "Using the wrong sample size",
+                "Choosing a two-sided test when a one-sided test was needed"
+              ],
+              "answer": 0,
+              "why": "A Type I error is a false alarm: the test says there is an effect when there is none. Its probability is alpha, usually 0.05."
+            },
+            {
+              "id": "A31",
+              "stem": "The power of a hypothesis test is:",
+              "options": [
+                "The same as the p-value",
+                "Alpha",
+                "The sample size divided by the population",
+                "One minus beta, the chance of detecting a real effect"
+              ],
+              "answer": 3,
+              "why": "Power is the probability of correctly rejecting a false null hypothesis. It rises with larger samples, larger effects and less noise."
+            },
+            {
+              "id": "A32",
+              "stem": "Which method compares the means of four different suppliers' parts?",
+              "options": [
+                "Paired t-test",
+                "One-way ANOVA",
+                "Chi-square goodness of fit",
+                "Simple linear regression"
+              ],
+              "answer": 1,
+              "why": "ANOVA compares the means of three or more groups in one test, avoiding the inflated error rate of repeated t-tests."
+            },
+            {
+              "id": "A33",
+              "stem": "Which test fits comparing the defect rate of two shifts?",
+              "options": [
+                "One-sample t-test",
+                "Paired t-test",
+                "Two-proportion test",
+                "F-test for variances"
+              ],
+              "answer": 2,
+              "why": "Each shift gives a proportion defective, so a two-proportion test (or the equivalent chi-square test on the 2x2 table) is the right comparison."
+            },
+            {
+              "id": "A34",
+              "stem": "A paired t-test is appropriate when:",
+              "options": [
+                "Two independent random samples are compared",
+                "The same units are measured before and after a change",
+                "The data are counts of defects",
+                "More than five groups are compared"
+              ],
+              "answer": 1,
+              "why": "Pairing by unit removes the between-unit differences and tests only the change within each unit, which gives far more power when units vary a lot."
+            },
+            {
+              "id": "A35",
+              "stem": "A correlation coefficient of -0.85 indicates:",
+              "options": [
+                "A strong negative linear relationship",
+                "A weak negative relationship",
+                "No relationship",
+                "A calculation error, because r cannot be negative"
+              ],
+              "answer": 0,
+              "why": "The sign shows direction and the size shows strength. Minus 0.85 is a strong negative linear relationship, though correlation alone does not prove causation."
+            },
+            {
+              "id": "A36",
+              "stem": "A regression model has R-squared of 0.78. That means:",
+              "options": [
+                "The model predicts 78% of future values correctly",
+                "The slope is 0.78",
+                "78% of the predictors are significant",
+                "About 78% of the variation in the response is explained by the model"
+              ],
+              "answer": 3,
+              "why": "R-squared is the share of the response variation accounted for by the model. The remaining 22% comes from other factors and noise."
+            },
+            {
+              "id": "A37",
+              "stem": "In FMEA, the risk priority number is calculated as:",
+              "options": [
+                "Severity plus occurrence plus detection",
+                "Severity times occurrence times detection",
+                "Occurrence divided by detection",
+                "Severity times cost"
+              ],
+              "answer": 1,
+              "why": "RPN multiplies severity, occurrence and detection, each scored on a 1 to 10 scale, so the highest numbers flag the risks to work on first."
+            },
+            {
+              "id": "A38",
+              "stem": "Two failure modes have the same RPN. One has severity 9, the other severity 3. Which is worked first?",
+              "options": [
+                "The one with severity 3, because it is easier to fix",
+                "Whichever is cheaper to fix",
+                "The one with severity 9, because its effect is far worse",
+                "Neither, since the RPNs are equal"
+              ],
+              "answer": 2,
+              "why": "Severity is the effect on the customer or on safety. A high severity mode can be unacceptable even when its RPN is not the highest."
+            },
+            {
+              "id": "A39",
+              "stem": "The purpose of the 5 Whys is to:",
+              "options": [
+                "Keep asking why until the underlying cause, not just a symptom, is found",
+                "Ask the customer five questions",
+                "Run five experiments",
+                "Check five samples per hour"
+              ],
+              "answer": 0,
+              "why": "Each why moves the team one level deeper, from the symptom towards a cause that can actually be eliminated. Stopping at the first plausible answer is the usual failure."
+            },
+            {
+              "id": "A40",
+              "stem": "Which is the strongest way to confirm a suspected root cause?",
+              "options": [
+                "Agreeing with the team that it makes sense",
+                "Finding it mentioned in a manual",
+                "Noting that the problem started around the same time",
+                "Turning the suspected cause on and off and watching the effect on the output"
+              ],
+              "answer": 3,
+              "why": "A cause is confirmed when changing it changes the result, and removing it removes the problem. That is what a designed experiment or a controlled trial provides."
+            },
+            {
+              "id": "A41",
+              "stem": "A scatter plot whose points follow a clear curve rather than a straight line shows:",
+              "options": [
+                "A calculation error",
+                "A nonlinear relationship",
+                "No relationship",
+                "Proof that the x variable causes y"
+              ],
+              "answer": 1,
+              "why": "Pearson correlation only measures straight-line association. A curved pattern means the relationship exists but is nonlinear, so a transformation or a different model may fit better."
+            },
+            {
+              "id": "A42",
+              "stem": "A 95% confidence interval for a mean means:",
+              "options": [
+                "95% of the sample values lie inside the interval",
+                "There is a 95% chance the sample mean equals the population mean",
+                "If the study were repeated many times, about 95% of such intervals would contain the true mean",
+                "The process meets its specification 95% of the time"
+              ],
+              "answer": 2,
+              "why": "The confidence level describes the procedure's long-run success rate, not the probability that this one interval contains the truth."
+            }
+          ]
         }
       ]
     },
@@ -1139,6 +1562,107 @@
               "why": "True. Inventory is one of the eight wastes because it ties up cash and hides problems. Lean reduces the need for it by attacking variation and improving flow."
             }
           ]
+        },
+        {
+          "label": "DOE, Lean and kaizen in practice",
+          "items": [
+            {
+              "id": "I19",
+              "stem": "A full factorial experiment with four factors at two levels has how many runs?",
+              "options": [
+                "8",
+                "4",
+                "16",
+                "32"
+              ],
+              "answer": 2,
+              "why": "Two to the power of four is 16. Each added two-level factor doubles the number of runs in a full factorial design."
+            },
+            {
+              "id": "I20",
+              "stem": "What is the main purpose of replication in a designed experiment?",
+              "options": [
+                "To make the experiment take longer",
+                "To estimate the experimental error so effects can be judged",
+                "To remove the need for randomisation",
+                "To avoid blocking"
+              ],
+              "answer": 1,
+              "why": "Without replication there is no independent estimate of error, so the team cannot tell a real effect from noise."
+            },
+            {
+              "id": "I21",
+              "stem": "Why are run orders randomised in an experiment?",
+              "options": [
+                "To spread the influence of nuisance factors such as warm-up, drift and operator fatigue",
+                "To make the analysis simpler",
+                "To reduce the number of runs",
+                "To hide the design from the operators"
+              ],
+              "answer": 0,
+              "why": "Randomisation stops a nuisance factor that drifts over time from being confounded with a factor of interest."
+            },
+            {
+              "id": "I22",
+              "stem": "Which of these is one of the eight wastes?",
+              "options": [
+                "Calibration",
+                "Brainstorming",
+                "Standard work",
+                "Waiting"
+              ],
+              "answer": 3,
+              "why": "The eight wastes are defects, overproduction, waiting, non-utilised talent, transportation, inventory, motion and extra processing."
+            },
+            {
+              "id": "I23",
+              "stem": "The 5S method is:",
+              "options": [
+                "Safety, speed, standards, statistics, sustain",
+                "Sort, set in order, shine, standardise, sustain",
+                "Sort, study, solve, standardise, share",
+                "Select, simplify, study, solve, sustain"
+              ],
+              "answer": 1,
+              "why": "5S organises the workplace so the right tools and information are easy to find and abnormal conditions are obvious."
+            },
+            {
+              "id": "I24",
+              "stem": "A poka-yoke is:",
+              "options": [
+                "A statistical test for normality",
+                "A type of control chart",
+                "A device or design that prevents an error from being made or passed on",
+                "A meeting to review defects"
+              ],
+              "answer": 2,
+              "why": "Poka-yoke is error proofing: fixtures, sensors, colour coding or software checks that make the mistake impossible or immediately visible."
+            },
+            {
+              "id": "I25",
+              "stem": "SMED focuses on:",
+              "options": [
+                "Cutting changeover time so smaller batches become economical",
+                "Reducing staff numbers",
+                "Measuring customer satisfaction",
+                "Eliminating the need for control charts"
+              ],
+              "answer": 0,
+              "why": "Single minute exchange of die converts internal setup steps to external ones and streamlines the rest, which shortens changeovers and allows smaller lots."
+            },
+            {
+              "id": "I26",
+              "stem": "Kaizen is best described as:",
+              "options": [
+                "A one-off large capital project",
+                "A statistical process control method",
+                "A supplier audit",
+                "Continuous small improvements made by the people who do the work"
+              ],
+              "answer": 3,
+              "why": "Kaizen is incremental, ongoing improvement driven by the team closest to the process, rather than a single big change imposed from above."
+            }
+          ]
         }
       ]
     },
@@ -1299,6 +1823,107 @@
               ],
               "answer": 0,
               "why": "Capability indices describe a predictable process. On an unstable process the variation estimate changes from moment to moment."
+            }
+          ]
+        },
+        {
+          "label": "SPC, capability and control plans in practice",
+          "items": [
+            {
+              "id": "C13",
+              "stem": "Which control chart suits continuous measurements taken in subgroups of five?",
+              "options": [
+                "p chart",
+                "Xbar and R chart",
+                "c chart",
+                "u chart"
+              ],
+              "answer": 1,
+              "why": "Subgroups of two to about nine continuous measurements are charted with an Xbar chart for the mean and an R chart for the within-subgroup spread."
+            },
+            {
+              "id": "C14",
+              "stem": "Which chart is used for the number of defects found per unit when the sample size is constant?",
+              "options": [
+                "Xbar and R chart",
+                "np chart",
+                "c chart",
+                "I-MR chart"
+              ],
+              "answer": 2,
+              "why": "The c chart tracks counts of defects per unit for a constant inspection unit. The u chart is used when the unit size varies."
+            },
+            {
+              "id": "C15",
+              "stem": "A single point beyond a control limit on an otherwise stable chart indicates:",
+              "options": [
+                "A special cause that should be investigated",
+                "Normal common-cause variation",
+                "That the control limits are wrong",
+                "That the specification has changed"
+              ],
+              "answer": 0,
+              "why": "Control limits describe what common-cause variation can produce. A point outside them is evidence of an assignable, special cause."
+            },
+            {
+              "id": "C16",
+              "stem": "Seven consecutive points on one side of the centre line is:",
+              "options": [
+                "Perfectly normal",
+                "Evidence the chart was calculated wrongly",
+                "A sign the process is in control",
+                "A run, indicating a shift in the process mean"
+              ],
+              "answer": 3,
+              "why": "The run rule flags sustained shifts that a single point would miss. Seven in a row on one side is very unlikely from chance alone."
+            },
+            {
+              "id": "C17",
+              "stem": "A centred process has Cp equal to 1.0. This means:",
+              "options": [
+                "The process is incapable",
+                "The specification width equals six standard deviations of the process",
+                "Half the output is out of specification",
+                "Cpk must be greater than Cp"
+              ],
+              "answer": 1,
+              "why": "Cp compares the specification width with six sigma of process variation. A value of 1.0 means the spec width is exactly six sigma, with no margin for drift."
+            },
+            {
+              "id": "C18",
+              "stem": "Cpk is much lower than Cp. What does that tell you?",
+              "options": [
+                "The process is perfectly centred",
+                "The measurement system is broken",
+                "The process mean is off centre within the specification",
+                "The sample is too large"
+              ],
+              "answer": 2,
+              "why": "Cp ignores centring; Cpk penalises a mean that sits away from the target. A large gap between them means the process is capable but poorly centred."
+            },
+            {
+              "id": "C19",
+              "stem": "A control plan should state:",
+              "options": [
+                "What is controlled, how it is measured, the frequency, who does it and the reaction when it is out of control",
+                "Only the specification limits",
+                "Only the name of the process owner",
+                "Only the audit schedule"
+              ],
+              "answer": 0,
+              "why": "A control plan is the operating document that keeps the gains: the characteristic, the method, the sample and frequency, the owner, and the action to take when the result is outside the plan."
+            },
+            {
+              "id": "C20",
+              "stem": "Control chart limits are calculated from:",
+              "options": [
+                "The customer's specification limits",
+                "The target value plus and minus 10%",
+                "The previous month's average",
+                "The process's own variation, typically at three standard deviations"
+              ],
+              "answer": 3,
+              "why": "Control limits come from the process data, not from the specification. Specification limits describe what the customer accepts; control limits describe what the process naturally produces."
             }
           ]
         }

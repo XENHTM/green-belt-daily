@@ -1,8 +1,8 @@
 # Green Belt Daily
 
-A small web app that gives you five CSSC Six Sigma Green Belt practice questions every day, drawn from a 100-question bank.
+A small web app that gives you five CSSC Six Sigma Green Belt practice questions every day, drawn from a 150-question bank.
 
-Live: https://metahserver-cmd.github.io/green-belt-daily/
+Live: https://xenhtm.github.io/green-belt-daily/
 
 ## What it does
 
@@ -12,9 +12,9 @@ Live: https://metahserver-cmd.github.io/green-belt-daily/
 
 ## How the daily update works
 
-`daily.json` holds the rotation: a shuffled order of the 100 question ids, a start date, and one entry per day with the ids served that day.
+`daily.json` holds the rotation: a shuffled order of the question ids, a start date, and one entry per day with the ids served that day.
 
-`.github/workflows/daily.yml` runs `build-daily.mjs` every day at 00:10 Doha time (21:10 UTC) and commits the new days. The script always fills through *tomorrow*, so a missed run never leaves a gap, and when the bank has been used up it reshuffles and starts a new round.
+`.github/workflows/daily.yml` runs `build-daily.mjs` every day at 00:10 Doha time (21:10 UTC) and commits the new days. The script always fills through *tomorrow*, so a missed run never leaves a gap, and when the bank has been used up (30 days at 5 a day) it reshuffles and starts a new round.
 
 Run it by hand any time:
 
@@ -30,7 +30,7 @@ Change the number of questions per day by editing `perDay` in `daily.json` (then
 index.html                  page shell
 styles.css                  styling
 app.js                      the whole app (no build step, no dependencies)
-questions.json              the 100 questions, grouped by phase and topic
+questions.json              the 150 questions, grouped by phase and topic
 daily.json                  the daily rotation and the log of days served
 build-daily.mjs             extends the log; run by the daily workflow
 .github/workflows/daily.yml the daily job
@@ -38,6 +38,6 @@ build-daily.mjs             extends the log; run by the daily workflow
 
 ## The bank
 
-100 original practice questions in the CSSC Green Belt style: Define 18, Measure 24, Analyze 28, Improve 18, Control 12. Each has four options, one correct answer and a short explanation.
+150 original practice questions in the CSSC Green Belt style: Define 26, Measure 36, Analyze 42, Improve 26, Control 20. Each has four options, one correct answer and a short explanation.
 
 Exam facts the page quotes: 100 questions, multiple choice and true/false, open book, 2 hours, pass at 280 of 400 points, $195 standard fee. Not affiliated with CSSC.
