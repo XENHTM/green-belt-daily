@@ -1,0 +1,1308 @@
+{
+  "meta": {
+    "title": "CSSC Six Sigma Green Belt - daily practice",
+    "note": "100 original practice questions, English, in the CSSC Green Belt style.",
+    "exam": {
+      "questions": 100,
+      "minutes": 120,
+      "pass_points": 280,
+      "max_points": 400,
+      "open_book": true,
+      "cost_usd": 195
+    }
+  },
+  "phases": [
+    {
+      "slug": "define",
+      "nav": "Define",
+      "title": "Define",
+      "intro": "Project setup, the customer's voice and the boundaries of the problem. The exam tests definitions here more than calculations.",
+      "topics": [
+        {
+          "label": "Six Sigma and DMAIC fundamentals",
+          "items": [
+            {
+              "id": "D1",
+              "stem": "Six Sigma performance, 3.4 defects per million opportunities, corresponds to which sigma level once the standard 1.5-sigma long-term shift is allowed for?",
+              "options": [
+                "3 sigma",
+                "4.5 sigma",
+                "6 sigma",
+                "5 sigma"
+              ],
+              "answer": 2,
+              "why": "A 6-sigma process with the mean drifting up to 1.5 sigma over time yields about 3.4 DPMO. The 1.5 shift is why 6 sigma is not 0.002 DPMO."
+            },
+            {
+              "id": "D2",
+              "stem": "Which DMAIC phase establishes the business case, the problem statement and the project scope?",
+              "options": [
+                "Define",
+                "Measure",
+                "Analyze",
+                "Control"
+              ],
+              "answer": 0,
+              "why": "Define produces the charter: problem, goal, scope, team, milestones and expected benefit."
+            },
+            {
+              "id": "D3",
+              "stem": "Compared with a Black Belt, a Green Belt's role is best described as:",
+              "options": [
+                "Leading large cross-functional projects full time",
+                "Auditing other belts' projects",
+                "Setting corporate strategy",
+                "Leading or supporting smaller projects in their own area while keeping their regular job"
+              ],
+              "answer": 3,
+              "why": "A Green Belt stays in the day job and takes on smaller, well-defined projects, often as part of a Black Belt's team."
+            },
+            {
+              "id": "D4",
+              "stem": "Which of these is not one of the five DMAIC phases?",
+              "options": [
+                "Define",
+                "Measure",
+                "Design",
+                "Control"
+              ],
+              "answer": 2,
+              "why": "Design belongs to DMADV (design for Six Sigma), used for a new process rather than an existing one."
+            },
+            {
+              "id": "D5",
+              "stem": "A team has used data to confirm which inputs drive the output and is now testing changes to those inputs. Which phase are they in?",
+              "options": [
+                "Measure",
+                "Analyze",
+                "Improve",
+                "Control"
+              ],
+              "answer": 2,
+              "why": "Confirming causes closes Analyze; piloting and validating the changes is Improve."
+            },
+            {
+              "id": "D6",
+              "stem": "The main purpose of the Control phase is to:",
+              "options": [
+                "Prove the root cause",
+                "Hold the gains by standardizing and monitoring the improved process",
+                "Collect baseline data",
+                "Select the project"
+              ],
+              "answer": 1,
+              "why": "Control hands the improved process over with a control plan, standard work, monitoring and a reaction plan."
+            },
+            {
+              "id": "D7",
+              "stem": "Which is the strongest problem statement for a Define phase?",
+              "options": [
+                "Poor quality is hurting us.",
+                "Between 1 Oct and 31 Dec, 12% of invoice packets sent to clients A to C were returned for missing signatures, against a target of 2%.",
+                "We need better software.",
+                "Operators do not care about quality."
+              ],
+              "answer": 1,
+              "why": "A good problem statement states what, where, when, how much, and the gap to target, without naming a cause or a solution."
+            },
+            {
+              "id": "D8",
+              "stem": "In the expression Y = f(X), what does X represent?",
+              "options": [
+                "The input process variables that drive the output",
+                "The number of defects",
+                "The sample size",
+                "The specification limits"
+              ],
+              "answer": 0,
+              "why": "Y is the output or result; X are the process inputs the team can control or change. Six Sigma finds and controls the vital few Xs."
+            },
+            {
+              "id": "D9",
+              "stem": "True or false: Six Sigma is mainly a set of statistical tools, so it succeeds without leadership support or deliberate project selection.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "why": "False. The statistics sit inside a management system. Sponsor support, resources and good project selection decide whether projects deliver."
+            },
+            {
+              "id": "D10",
+              "stem": "Which measure expresses defects per million opportunities?",
+              "options": [
+                "DPMO",
+                "DPU",
+                "RTY",
+                "OEE"
+              ],
+              "answer": 0,
+              "why": "DPMO = defects divided by (units multiplied by opportunities per unit), multiplied by one million."
+            }
+          ]
+        },
+        {
+          "label": "VOC, CTQ, charter, SIPOC and stakeholders",
+          "items": [
+            {
+              "id": "D11",
+              "stem": "VOC stands for:",
+              "options": [
+                "Voice of the Customer",
+                "Variation of Cost",
+                "Verification of Compliance",
+                "Value of Capability"
+              ],
+              "answer": 0,
+              "why": "Voice of the Customer is the input that gets translated into measurable requirements."
+            },
+            {
+              "id": "D12",
+              "stem": "Turning a customer statement such as \"I need the report by 9 am\" into a measurable requirement produces a:",
+              "options": [
+                "Control chart",
+                "Pareto chart",
+                "Cause-and-effect diagram",
+                "CTQ characteristic"
+              ],
+              "answer": 3,
+              "why": "A CTQ (critical to quality) is the customer need restated so it can be measured, for example reports delivered by 09:00 on 98% of days."
+            },
+            {
+              "id": "D13",
+              "stem": "In a SIPOC diagram, the P stands for:",
+              "options": [
+                "Product",
+                "Process",
+                "Performance",
+                "Plan"
+              ],
+              "answer": 1,
+              "why": "SIPOC is Suppliers, Inputs, Process, Outputs, Customers: a high-level view of the process and its boundaries."
+            },
+            {
+              "id": "D14",
+              "stem": "In a SIPOC diagram, the customer column lists:",
+              "options": [
+                "Internal departments only",
+                "The project sponsor",
+                "The supplier of raw material",
+                "Whoever receives the output of the process"
+              ],
+              "answer": 3,
+              "why": "The customer is the receiver of the output, internal or external. It keeps the team focused on who defines value."
+            },
+            {
+              "id": "D15",
+              "stem": "In the Kano model, a must-be (basic) requirement is one where:",
+              "options": [
+                "More of it delights customers in proportion",
+                "Customers do not care either way",
+                "Its absence causes strong dissatisfaction, but its presence is barely noticed",
+                "It is an unexpected feature that delights when present"
+              ],
+              "answer": 2,
+              "why": "Must-be needs are taken for granted: meeting them earns nothing, missing them damages satisfaction badly."
+            },
+            {
+              "id": "D16",
+              "stem": "Which is the best goal statement for a charter?",
+              "options": [
+                "Improve customer satisfaction",
+                "Reduce the invoice return rate from 12% to 2% by 31 March",
+                "Work harder on accuracy",
+                "Install new invoicing software"
+              ],
+              "answer": 1,
+              "why": "The goal should be specific, measurable, achievable, relevant and time-bound, with a baseline and a target."
+            },
+            {
+              "id": "D17",
+              "stem": "Which of these belongs in a project charter?",
+              "options": [
+                "The full data analysis",
+                "The control chart constants",
+                "The problem and goal statements, scope, team, milestones and expected benefit",
+                "The complete list of raw observations"
+              ],
+              "answer": 2,
+              "why": "The charter is a one-page agreement on what the project is, who is on it, and what success looks like. Analysis comes later."
+            },
+            {
+              "id": "D18",
+              "stem": "A stakeholder can block the project but shows little interest in it. How should the team manage them?",
+              "options": [
+                "Ignore them until the project ends",
+                "Send them all the analysis detail every week",
+                "Move the project to another site",
+                "Keep them satisfied: brief them on what affects them, without flooding them with detail"
+              ],
+              "answer": 3,
+              "why": "High power with low interest calls for keeping them satisfied. High power with high interest calls for close engagement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "measure",
+      "nav": "Measure",
+      "title": "Measure",
+      "intro": "Data types, sampling, the measurement system and the first look at the data. Measurement questions are heavily weighted on most Green Belt exams.",
+      "topics": [
+        {
+          "label": "Data types, sampling and measurement scales",
+          "items": [
+            {
+              "id": "M1",
+              "stem": "The number of defects found in a unit is which type of data?",
+              "options": [
+                "Continuous",
+                "Discrete (attribute)",
+                "Ordinal",
+                "Interval"
+              ],
+              "answer": 1,
+              "why": "Counts of defects are discrete. Continuous data carries decimals on a scale, such as 4.62 mm."
+            },
+            {
+              "id": "M2",
+              "stem": "Cycle time measured in seconds is:",
+              "options": [
+                "Continuous data",
+                "Discrete data",
+                "Nominal data",
+                "Binary data"
+              ],
+              "answer": 0,
+              "why": "Time measured on a scale is continuous, and continuous data gives more information per observation than attribute data."
+            },
+            {
+              "id": "M3",
+              "stem": "Which measurement scale has a true zero and supports meaningful ratios?",
+              "options": [
+                "Nominal",
+                "Ordinal",
+                "Interval",
+                "Ratio"
+              ],
+              "answer": 3,
+              "why": "Ratio scales have a true zero, so 20 seconds is twice 10 seconds. Interval scales, such as Celsius, do not."
+            },
+            {
+              "id": "M4",
+              "stem": "A satisfaction rating from 1 star to 5 stars is measured on which scale?",
+              "options": [
+                "Nominal",
+                "Ordinal",
+                "Interval",
+                "Ratio"
+              ],
+              "answer": 1,
+              "why": "Ordinal: the order matters but the distance between 1 and 2 is not necessarily the same as between 4 and 5."
+            },
+            {
+              "id": "M5",
+              "stem": "Taking every twentieth unit off the line for inspection is which sampling method?",
+              "options": [
+                "Simple random sampling",
+                "Stratified sampling",
+                "Systematic sampling",
+                "Cluster sampling"
+              ],
+              "answer": 2,
+              "why": "Systematic sampling uses a fixed interval. It is simple but can align with a repeating pattern in the process."
+            },
+            {
+              "id": "M6",
+              "stem": "Dividing the population by shift and taking a random sample within each shift is:",
+              "options": [
+                "Stratified sampling",
+                "Convenience sampling",
+                "Cluster sampling",
+                "Systematic sampling"
+              ],
+              "answer": 0,
+              "why": "Stratified sampling samples within defined groups so each is represented, which sharpens comparisons between shifts."
+            },
+            {
+              "id": "M7",
+              "stem": "Which sampling approach carries the greatest risk of bias?",
+              "options": [
+                "Simple random sampling",
+                "Stratified sampling",
+                "Convenience sampling",
+                "Systematic sampling"
+              ],
+              "answer": 2,
+              "why": "Convenience sampling takes whatever is easiest to reach, so the sample may not represent the population."
+            },
+            {
+              "id": "M8",
+              "stem": "To halve the width of a confidence interval for a mean, the sample size must be about:",
+              "options": [
+                "Halved",
+                "Doubled",
+                "Quadrupled",
+                "Unchanged"
+              ],
+              "answer": 2,
+              "why": "The interval width is proportional to 1 divided by the square root of n, so halving the width needs four times the sample."
+            }
+          ]
+        },
+        {
+          "label": "Measurement systems analysis (MSA)",
+          "items": [
+            {
+              "id": "M9",
+              "stem": "A Gage R&R study estimates which two components of measurement variation?",
+              "options": [
+                "Bias and linearity",
+                "Repeatability and reproducibility",
+                "Stability and resolution",
+                "Accuracy and calibration"
+              ],
+              "answer": 1,
+              "why": "Repeatability is the equipment or within-appraiser variation; reproducibility is the between-appraiser variation."
+            },
+            {
+              "id": "M10",
+              "stem": "Repeatability in a Gage R&R study is the variation seen when:",
+              "options": [
+                "Different appraisers measure the same part",
+                "Different parts are measured",
+                "One appraiser measures the same part repeatedly with the same gage",
+                "The same part is measured across different shifts"
+              ],
+              "answer": 2,
+              "why": "Repeatability is the same appraiser, same part, same gage. Differences between appraisers are reproducibility."
+            },
+            {
+              "id": "M11",
+              "stem": "Under the usual AIAG rule of thumb, a %GRR of study variation above what value is generally unacceptable?",
+              "options": [
+                "1%",
+                "5%",
+                "10%",
+                "30%"
+              ],
+              "answer": 3,
+              "why": "Below 10% is acceptable, 10% to 30% may be acceptable depending on the application, and above 30% is unacceptable."
+            },
+            {
+              "id": "M12",
+              "stem": "Which study checks whether inspectors agree on a pass or fail judgement?",
+              "options": [
+                "Crossed Gage R&R",
+                "Attribute agreement analysis",
+                "Linearity study",
+                "Bias study"
+              ],
+              "answer": 1,
+              "why": "Attribute agreement analysis compares each appraiser with themselves, with the others, and with a known standard."
+            },
+            {
+              "id": "M13",
+              "stem": "A gage reads 10.02, 10.02 and 10.03 on the same part, but the true value is 10.20. The measurement system has:",
+              "options": [
+                "High bias and low repeatability",
+                "Low bias and high repeatability",
+                "High bias and high repeatability",
+                "No bias and no repeatability problem"
+              ],
+              "answer": 2,
+              "why": "The readings are tightly grouped, so repeatability is good, but they sit 0.18 away from the true value, which is large bias."
+            },
+            {
+              "id": "M14",
+              "stem": "The number of distinct categories (ndc) from a Gage R&R should be at least:",
+              "options": [
+                "1",
+                "2",
+                "5",
+                "30"
+              ],
+              "answer": 2,
+              "why": "Five or more distinct categories means the gage can separate parts into enough groups to be useful for process control."
+            },
+            {
+              "id": "M15",
+              "stem": "Which study checks whether measurement error stays consistent across the gage's operating range?",
+              "options": [
+                "Linearity",
+                "Repeatability",
+                "Kappa",
+                "Resolution"
+              ],
+              "answer": 0,
+              "why": "Linearity compares bias at low and high reference values. A gage can be accurate in the middle of its range and biased at the ends."
+            },
+            {
+              "id": "M16",
+              "stem": "True or false: If the measurement system is unacceptable, process capability indices calculated from its data are still valid.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "why": "False. Gage variation inflates the observed spread, so Cp and Cpk are understated. Fix the measurement system first."
+            }
+          ]
+        },
+        {
+          "label": "Descriptive statistics",
+          "items": [
+            {
+              "id": "M17",
+              "stem": "Which measure of center is most affected by one extreme outlier?",
+              "options": [
+                "Median",
+                "Mode",
+                "Mean",
+                "Midrange of the middle half"
+              ],
+              "answer": 2,
+              "why": "The mean uses every value, so one extreme point pulls it. The median is resistant to outliers."
+            },
+            {
+              "id": "M18",
+              "stem": "For the data set 2, 4, 4, 6, 20, the median is:",
+              "options": [
+                "4",
+                "6",
+                "7.2",
+                "20"
+              ],
+              "answer": 0,
+              "why": "With five ordered values the median is the third one, 4. The mean would be 7.2, dragged up by the 20."
+            },
+            {
+              "id": "M19",
+              "stem": "The sample standard deviation measures:",
+              "options": [
+                "The distance between the largest and smallest value",
+                "The typical distance of observations from the mean",
+                "The middle value of the data",
+                "The most frequent value"
+              ],
+              "answer": 1,
+              "why": "Standard deviation is the square root of the average squared deviation from the mean, in the same units as the data."
+            },
+            {
+              "id": "M20",
+              "stem": "A distribution with a long tail to the right is:",
+              "options": [
+                "Symmetric",
+                "Negatively skewed",
+                "Positively skewed",
+                "Uniform"
+              ],
+              "answer": 2,
+              "why": "A tail toward the high values is positive (right) skew. The mean sits above the median in that case."
+            },
+            {
+              "id": "M21",
+              "stem": "In a normal distribution, about what percentage of values lies within two standard deviations of the mean?",
+              "options": [
+                "68%",
+                "95%",
+                "99.7%",
+                "50%"
+              ],
+              "answer": 1,
+              "why": "The empirical rule gives about 68% within one sigma, 95% within two, and 99.7% within three."
+            },
+            {
+              "id": "M22",
+              "stem": "Which chart best shows the shape, center and spread of a set of continuous measurements?",
+              "options": [
+                "Pareto chart",
+                "Histogram",
+                "Control chart",
+                "Scatter diagram"
+              ],
+              "answer": 1,
+              "why": "A histogram groups values into bins so the distribution's shape is visible. A control chart shows behavior over time."
+            },
+            {
+              "id": "M23",
+              "stem": "The box of a box plot spans:",
+              "options": [
+                "The mean plus and minus one standard deviation",
+                "The full range of the data",
+                "The interquartile range, from the first to the third quartile",
+                "The 5th to the 95th percentile"
+              ],
+              "answer": 2,
+              "why": "The box holds the middle 50% of the data, Q1 to Q3, with the median marked inside it."
+            },
+            {
+              "id": "M24",
+              "stem": "A process has a mean of 50 and a standard deviation of 4. A value of 62 is how many standard deviations from the mean?",
+              "options": [
+                "1",
+                "2",
+                "3",
+                "12"
+              ],
+              "answer": 2,
+              "why": "Z equals (62 minus 50) divided by 4, which is 3. That is a 3-sigma value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "analyze",
+      "nav": "Analyze",
+      "title": "Analyze",
+      "intro": "Probability, inference and root-cause tools. This is where most of the numerical work sits, so expect the most questions from this phase.",
+      "topics": [
+        {
+          "label": "Probability and distributions",
+          "items": [
+            {
+              "id": "A1",
+              "stem": "The probability of rolling a 4 or a 6 on one fair six-sided die is:",
+              "options": [
+                "1/6",
+                "1/3",
+                "1/2",
+                "2/3"
+              ],
+              "answer": 1,
+              "why": "The two outcomes are mutually exclusive, so add them: 1/6 plus 1/6 equals 2/6, or 1/3."
+            },
+            {
+              "id": "A2",
+              "stem": "Two independent events each have a probability of 0.5. The probability that both occur is:",
+              "options": [
+                "0.25",
+                "0.5",
+                "0.75",
+                "1.0"
+              ],
+              "answer": 0,
+              "why": "For independent events, multiply: 0.5 times 0.5 equals 0.25."
+            },
+            {
+              "id": "A3",
+              "stem": "Which distribution models the number of defects found in a fixed area of material?",
+              "options": [
+                "Normal",
+                "Poisson",
+                "Exponential",
+                "Uniform"
+              ],
+              "answer": 1,
+              "why": "The Poisson distribution counts rare events in a fixed exposure, such as defects per square metre or per shift."
+            },
+            {
+              "id": "A4",
+              "stem": "Which distribution models the number of successes in a fixed number of independent trials with a constant probability?",
+              "options": [
+                "Binomial",
+                "Poisson",
+                "Normal",
+                "Weibull"
+              ],
+              "answer": 0,
+              "why": "The binomial applies to a fixed number of trials with two outcomes and a constant probability, such as 20 units inspected."
+            },
+            {
+              "id": "A5",
+              "stem": "A binomial process has 20 trials and a probability of success of 0.1. Its mean is:",
+              "options": [
+                "0.1",
+                "2",
+                "1.8",
+                "20"
+              ],
+              "answer": 1,
+              "why": "The binomial mean is n times p, so 20 times 0.1 equals 2. The variance is n times p times (1 minus p), which is 1.8."
+            },
+            {
+              "id": "A6",
+              "stem": "For a Poisson distribution, which statement is true?",
+              "options": [
+                "The mean and the variance are equal",
+                "The mean is always 1",
+                "The variance is the square of the mean",
+                "It applies only to continuous measurements"
+              ],
+              "answer": 0,
+              "why": "Poisson counts have equal mean and variance, both equal to lambda. That is a quick check when the fit looks doubtful."
+            },
+            {
+              "id": "A7",
+              "stem": "A normal distribution is fully described by:",
+              "options": [
+                "Its mean and standard deviation",
+                "Its median and mode only",
+                "Its range",
+                "Its skewness"
+              ],
+              "answer": 0,
+              "why": "Mean sets the center, standard deviation sets the spread. Nothing else is needed to define the curve."
+            },
+            {
+              "id": "A8",
+              "stem": "A process produces 2% defective units. What is the probability that a randomly chosen unit is good?",
+              "options": [
+                "0.02",
+                "0.2",
+                "0.98",
+                "0.5"
+              ],
+              "answer": 2,
+              "why": "The complement rule: 1 minus 0.02 equals 0.98."
+            }
+          ]
+        },
+        {
+          "label": "Hypothesis testing and inference",
+          "items": [
+            {
+              "id": "A9",
+              "stem": "The null hypothesis in a hypothesis test usually states:",
+              "options": [
+                "The difference or effect the team hopes to find",
+                "No difference or no effect",
+                "That the data are wrong",
+                "The target value after improvement"
+              ],
+              "answer": 1,
+              "why": "The null hypothesis assumes no effect or no difference. The alternative is what the team wants evidence for."
+            },
+            {
+              "id": "A10",
+              "stem": "A test returns a p-value of 0.03 with a significance level of 0.05. The correct conclusion is:",
+              "options": [
+                "There is a 3% chance the null hypothesis is true",
+                "Reject the null hypothesis",
+                "Accept the null hypothesis",
+                "The result is not significant"
+              ],
+              "answer": 1,
+              "why": "Because 0.03 is below 0.05, reject the null. The p-value is the chance of data this extreme if the null were true, not the chance the null is true."
+            },
+            {
+              "id": "A11",
+              "stem": "A Type I error occurs when:",
+              "options": [
+                "A real effect is missed",
+                "A false alarm is raised: the null is rejected when it is true",
+                "The sample is too large",
+                "The measurement system is biased"
+              ],
+              "answer": 1,
+              "why": "Type I error is the producer's risk, set by alpha. Type II error is missing a real effect, set by beta."
+            },
+            {
+              "id": "A12",
+              "stem": "The probability of a Type II error is denoted:",
+              "options": [
+                "Alpha",
+                "Beta",
+                "One minus alpha",
+                "The p-value"
+              ],
+              "answer": 1,
+              "why": "Beta is the chance of failing to detect a real effect. Power is 1 minus beta."
+            },
+            {
+              "id": "A13",
+              "stem": "Statistical power is:",
+              "options": [
+                "Alpha",
+                "One minus beta, the chance of detecting a real effect",
+                "The sample size",
+                "The confidence level"
+              ],
+              "answer": 1,
+              "why": "Power rises with a larger sample, a larger true effect, and less variation. Eighty percent is a common minimum."
+            },
+            {
+              "id": "A14",
+              "stem": "Which test compares the means of three or more groups?",
+              "options": [
+                "Paired t-test",
+                "Two-sample t-test",
+                "ANOVA",
+                "Chi-square test"
+              ],
+              "answer": 2,
+              "why": "ANOVA compares several means at once by splitting variation between groups and within groups. Repeated t-tests inflate the error rate."
+            },
+            {
+              "id": "A15",
+              "stem": "A team measures the same 15 operators' output before and after training. Which test fits?",
+              "options": [
+                "Two-sample t-test",
+                "Paired t-test",
+                "One-proportion test",
+                "F-test for variances"
+              ],
+              "answer": 1,
+              "why": "The two measurements are paired on the same person, so test the differences. A paired test is more sensitive than an unpaired one here."
+            },
+            {
+              "id": "A16",
+              "stem": "Which test compares the proportion defective between two suppliers?",
+              "options": [
+                "Two-proportion test",
+                "Paired t-test",
+                "ANOVA",
+                "I-MR chart"
+              ],
+              "answer": 0,
+              "why": "Proportions are compared with a two-proportion test or an equivalent chi-square test on the counts."
+            },
+            {
+              "id": "A17",
+              "stem": "Increasing the sample size, with everything else unchanged, does what to a confidence interval?",
+              "options": [
+                "Widens it",
+                "Narrows it",
+                "No effect",
+                "Doubles its width"
+              ],
+              "answer": 1,
+              "why": "The standard error falls as the square root of n grows, so the interval narrows and the estimate gets more precise."
+            },
+            {
+              "id": "A18",
+              "stem": "A 95% confidence interval for a process mean is 48.2 to 51.8. Which conclusion is correct?",
+              "options": [
+                "95% of individual parts fall in this range",
+                "The true mean is plausibly in this range, so a target of 50 is not contradicted",
+                "The process is capable",
+                "About 5% of parts are defective"
+              ],
+              "answer": 1,
+              "why": "A confidence interval is about the parameter, not individual parts. Because 50 lies inside the interval, the data are consistent with a mean of 50."
+            },
+            {
+              "id": "A19",
+              "stem": "True or false: Failing to reject the null hypothesis proves there is no difference.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "why": "False. It means the study did not find enough evidence. A real difference may exist but be smaller than the sample could detect."
+            },
+            {
+              "id": "A20",
+              "stem": "A normality test returns a p-value of 0.002. What does this tell the team?",
+              "options": [
+                "The data are normal",
+                "The data are not consistent with a normal distribution, so consider a transformation or a nonparametric test",
+                "The process mean has shifted",
+                "The sample is too small to judge"
+              ],
+              "answer": 1,
+              "why": "A low p-value rejects normality. Many capability and t-test results assume normality, so check the shape and adjust the method."
+            }
+          ]
+        },
+        {
+          "label": "Root cause, correlation and FMEA",
+          "items": [
+            {
+              "id": "A21",
+              "stem": "A Pareto chart helps a team:",
+              "options": [
+                "Prove causality",
+                "Focus on the few categories that account for most of the problem",
+                "Predict the next value",
+                "Set control limits"
+              ],
+              "answer": 1,
+              "why": "Pareto separates the vital few from the trivial many, using counts sorted from largest to smallest."
+            },
+            {
+              "id": "A22",
+              "stem": "A cause-and-effect (fishbone) diagram organizes:",
+              "options": [
+                "Data over time",
+                "Possible causes by category such as man, machine, method, material, measurement and environment",
+                "Costs by month",
+                "Customer requirements"
+              ],
+              "answer": 1,
+              "why": "The fishbone widens the search for causes before data narrows it. It shows hypotheses, not proven causes."
+            },
+            {
+              "id": "A23",
+              "stem": "A scatter plot gives a correlation coefficient of 0.92. This means:",
+              "options": [
+                "Changes in one variable cause changes in the other",
+                "A strong positive linear relationship exists",
+                "92% of the variation is explained",
+                "The variables are unrelated"
+              ],
+              "answer": 1,
+              "why": "Correlation measures the strength of a linear association, not causation. The share of variation explained is r squared, about 85%."
+            },
+            {
+              "id": "A24",
+              "stem": "In a simple linear regression, R squared is 0.81. This means:",
+              "options": [
+                "81% of the variation in the response is explained by the model",
+                "The slope of the line is 0.81",
+                "81% of predictions are correct",
+                "The correlation is 0.81 and negative"
+              ],
+              "answer": 0,
+              "why": "R squared is the proportion of response variation explained. The remaining 19% sits in the residuals."
+            },
+            {
+              "id": "A25",
+              "stem": "A residual plot shows a clear curved pattern. This suggests:",
+              "options": [
+                "The model fits well",
+                "A linear model may be inadequate, so a curve or another term is needed",
+                "The sample is too large",
+                "The response is constant"
+              ],
+              "answer": 1,
+              "why": "Residuals should look like random noise. A pattern means structure is left unexplained, or an assumption is violated."
+            },
+            {
+              "id": "A26",
+              "stem": "In FMEA, the risk priority number is calculated as:",
+              "options": [
+                "Severity plus occurrence plus detection",
+                "Severity times occurrence times detection",
+                "Severity divided by detection",
+                "Occurrence times detection"
+              ],
+              "answer": 1,
+              "why": "RPN multiplies the three 1 to 10 scores, giving a range up to 1000. Higher means more risk."
+            },
+            {
+              "id": "A27",
+              "stem": "In an FMEA scored from 1 to 10, a severity of 9 or 10 calls for:",
+              "options": [
+                "No action while the RPN stays low",
+                "Action to reduce severity or design the failure mode out, whatever the RPN",
+                "More inspection only",
+                "A new control chart"
+              ],
+              "answer": 1,
+              "why": "A severe effect, such as a safety risk, must be addressed even when occurrence or detection looks acceptable."
+            },
+            {
+              "id": "A28",
+              "stem": "In FMEA, a higher detection score means:",
+              "options": [
+                "The failure is easier to detect",
+                "The failure is harder to detect before it reaches the customer",
+                "The failure is less severe",
+                "The failure happens more rarely"
+              ],
+              "answer": 1,
+              "why": "The scale runs from 1, almost certain to be caught, to 10, no known control. High detection scores are bad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "improve",
+      "nav": "Improve",
+      "title": "Improve",
+      "intro": "Designed experiments and Lean thinking: how changes are tested and how flow is improved.",
+      "topics": [
+        {
+          "label": "Design of experiments",
+          "items": [
+            {
+              "id": "I1",
+              "stem": "A full factorial design with three factors at two levels each has how many runs?",
+              "options": [
+                "3",
+                "6",
+                "8",
+                "9"
+              ],
+              "answer": 2,
+              "why": "Two to the power of three is 8. Each factor doubles the runs, so five factors would need 32."
+            },
+            {
+              "id": "I2",
+              "stem": "Randomizing the run order of an experiment protects against:",
+              "options": [
+                "Measurement error",
+                "The effect of lurking or nuisance variables that drift over time",
+                "Small sample size",
+                "Rounding errors"
+              ],
+              "answer": 1,
+              "why": "Randomization spreads any time-related effect across all runs, so it does not look like a factor effect."
+            },
+            {
+              "id": "I3",
+              "stem": "Replication in an experiment allows the team to:",
+              "options": [
+                "Reduce the number of runs",
+                "Estimate experimental error and judge whether effects are real",
+                "Remove the need for a control group",
+                "Skip the analysis"
+              ],
+              "answer": 1,
+              "why": "Without replicated runs there is no independent estimate of error, so no effect can be tested for significance."
+            },
+            {
+              "id": "I4",
+              "stem": "An interaction exists when:",
+              "options": [
+                "Two factors have no effect",
+                "The effect of one factor depends on the level of another factor",
+                "A factor has three levels",
+                "The response stays constant"
+              ],
+              "answer": 1,
+              "why": "On an interaction plot the lines are not parallel. The best setting of one factor then depends on the other."
+            },
+            {
+              "id": "I5",
+              "stem": "Changing one factor at a time (OFAT) is weaker than a designed experiment mainly because it:",
+              "options": [
+                "Uses too much material",
+                "Cannot reveal interactions and needs more runs for the same information",
+                "Requires software",
+                "Produces too much data"
+              ],
+              "answer": 1,
+              "why": "OFAT misses interactions and gives less information per run. A factorial design varies factors together and still separates their effects."
+            },
+            {
+              "id": "I6",
+              "stem": "Center points in a factorial design are used mainly to:",
+              "options": [
+                "Test for curvature",
+                "Increase the number of factors",
+                "Randomize the runs",
+                "Set control limits"
+              ],
+              "answer": 0,
+              "why": "If the average at the center sits off the line predicted by the corner runs, the response is curved and a quadratic term may be needed."
+            },
+            {
+              "id": "I7",
+              "stem": "In a resolution III fractional factorial, main effects are:",
+              "options": [
+                "Completely free of aliasing",
+                "Aliased with two-factor interactions",
+                "Not estimable",
+                "Aliased only with three-factor interactions"
+              ],
+              "answer": 1,
+              "why": "Resolution III keeps main effects clear of each other but confounds them with two-factor interactions. Resolution IV clears main effects, and V clears two-factor interactions."
+            },
+            {
+              "id": "I8",
+              "stem": "Blocking is used to:",
+              "options": [
+                "Remove the effect of a known nuisance variable such as shift or batch",
+                "Increase the number of factors",
+                "Randomize treatments",
+                "Estimate curvature"
+              ],
+              "answer": 0,
+              "why": "Blocking groups runs so that a known source of variation affects every treatment equally, and can be taken out in the analysis."
+            }
+          ]
+        },
+        {
+          "label": "Lean and the eight wastes",
+          "items": [
+            {
+              "id": "I9",
+              "stem": "Which of these is not one of the eight wastes?",
+              "options": [
+                "Overproduction",
+                "Waiting",
+                "Inventory",
+                "Overtime"
+              ],
+              "answer": 3,
+              "why": "The eight are defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion and excess processing."
+            },
+            {
+              "id": "I10",
+              "stem": "The eight wastes are often remembered by which acronym?",
+              "options": [
+                "DOWNTIME",
+                "DMAIC",
+                "SIPOC",
+                "SMART"
+              ],
+              "answer": 0,
+              "why": "DOWNTIME: defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion, excess processing."
+            },
+            {
+              "id": "I11",
+              "stem": "Producing more than the customer needs, sooner than needed, is the waste of:",
+              "options": [
+                "Motion",
+                "Overproduction",
+                "Waiting",
+                "Defects"
+              ],
+              "answer": 1,
+              "why": "Overproduction is usually called the worst waste because it creates or hides the others: inventory, transport, waiting and rework."
+            },
+            {
+              "id": "I12",
+              "stem": "Takt time is calculated as:",
+              "options": [
+                "Available production time divided by customer demand",
+                "Customer demand divided by available time",
+                "Cycle time multiplied by the number of operators",
+                "Setup time divided by run time"
+              ],
+              "answer": 0,
+              "why": "Takt time is the pace the process must keep to meet demand, for example 480 minutes divided by 240 units gives 2 minutes per unit."
+            },
+            {
+              "id": "I13",
+              "stem": "A value stream map is used to:",
+              "options": [
+                "Show the flow of material and information, and separate value-added from non-value-added time",
+                "Calculate Cp and Cpk",
+                "Test hypotheses",
+                "Score failure modes"
+              ],
+              "answer": 0,
+              "why": "The map makes lead time and the ratio of value-added to total time visible, which points to where flow should improve."
+            },
+            {
+              "id": "I14",
+              "stem": "Poka-yoke means:",
+              "options": [
+                "Error-proofing a process so a mistake cannot pass",
+                "Reducing setup time",
+                "Levelling production",
+                "Automating inspection with control charts"
+              ],
+              "answer": 0,
+              "why": "Poka-yoke designs the step so the error is impossible or is caught immediately, such as a fixture that only accepts the correct part."
+            },
+            {
+              "id": "I15",
+              "stem": "5S is a workplace organization method whose steps include:",
+              "options": [
+                "Sort, set in order, shine, standardize, sustain",
+                "Sample, stratify, sort, summarize, sustain",
+                "Survey, solve, standardize, sustain, share",
+                "Sort, set limits, stop, study, ship"
+              ],
+              "answer": 0,
+              "why": "The five Ss build a clean, ordered, standard workplace and then hold it, which removes motion and search waste."
+            },
+            {
+              "id": "I16",
+              "stem": "Kanban supports Lean by:",
+              "options": [
+                "Pushing material to the next process on a schedule",
+                "Signalling replenishment from consumption, so material is pulled",
+                "Increasing batch size",
+                "Replacing standard work"
+              ],
+              "answer": 1,
+              "why": "A kanban is a pull signal. Downstream consumption triggers upstream production, which caps work in process."
+            },
+            {
+              "id": "I17",
+              "stem": "SMED focuses on:",
+              "options": [
+                "Reducing changeover and setup time",
+                "Reducing inventory counts",
+                "Shortening meetings",
+                "Increasing inspection frequency"
+              ],
+              "answer": 0,
+              "why": "Shorter setups make small batches economic, which lowers inventory and shortens lead time."
+            },
+            {
+              "id": "I18",
+              "stem": "True or false: In Lean thinking, inventory counts as waste even when it is held to cover variation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "why": "True. Inventory is one of the eight wastes because it ties up cash and hides problems. Lean reduces the need for it by attacking variation and improving flow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "control",
+      "nav": "Control",
+      "title": "Control",
+      "intro": "Keeping the gain: control charts, capability and the control plan. Watch the difference between control limits and specification limits.",
+      "topics": [
+        {
+          "label": "SPC and control charts",
+          "items": [
+            {
+              "id": "C1",
+              "stem": "Control limits on a control chart are usually set at:",
+              "options": [
+                "The specification limits",
+                "The mean plus and minus three standard deviations of the plotted statistic",
+                "The mean plus and minus one standard deviation",
+                "The customer's tolerance"
+              ],
+              "answer": 1,
+              "why": "Three sigma limits come from the process's own variation. Specification limits come from the customer, and the two answer different questions."
+            },
+            {
+              "id": "C2",
+              "stem": "A point falling outside a control limit indicates:",
+              "options": [
+                "Common-cause variation only",
+                "A special cause that should be investigated",
+                "That the specification limits are wrong",
+                "That the process is capable"
+              ],
+              "answer": 1,
+              "why": "A point beyond the limits is a low-probability event under common-cause variation, so look for a specific assignable cause."
+            },
+            {
+              "id": "C3",
+              "stem": "Control limits differ from specification limits because control limits:",
+              "options": [
+                "Are set by the customer",
+                "Come from the process's own variation and describe what the process is doing",
+                "Are always wider",
+                "Apply only to attribute data"
+              ],
+              "answer": 1,
+              "why": "Control limits are voice of the process; specification limits are voice of the customer. A process can be in control and still make bad parts."
+            },
+            {
+              "id": "C4",
+              "stem": "Which chart is used for individual measurements taken one at a time?",
+              "options": [
+                "X-bar and R",
+                "I-MR",
+                "p",
+                "c"
+              ],
+              "answer": 1,
+              "why": "The individuals chart plots single values, with a moving range chart beside it to estimate short-term variation."
+            },
+            {
+              "id": "C5",
+              "stem": "A p chart is used to monitor:",
+              "options": [
+                "The proportion defective, with a constant or varying sample size",
+                "Individual measurements",
+                "The number of defects per unit",
+                "The process mean"
+              ],
+              "answer": 0,
+              "why": "p charts handle pass or fail data as a proportion. They work when the subgroup size changes, unlike the np chart."
+            },
+            {
+              "id": "C6",
+              "stem": "Which chart monitors defects per unit when the sample size or exposure varies?",
+              "options": [
+                "c chart",
+                "u chart",
+                "np chart",
+                "X-bar chart"
+              ],
+              "answer": 1,
+              "why": "The u chart plots defects per unit with a changing area of opportunity. The c chart needs a constant sample size."
+            },
+            {
+              "id": "C7",
+              "stem": "Eight consecutive points on one side of the center line is:",
+              "options": [
+                "Normal variation",
+                "A signal of a shift that should be investigated",
+                "Proof the process is in control",
+                "A measurement error"
+              ],
+              "answer": 1,
+              "why": "A run of eight on one side is a standard out-of-control rule, even though every point sits inside the control limits."
+            }
+          ]
+        },
+        {
+          "label": "Process capability, Cp and Cpk",
+          "items": [
+            {
+              "id": "C8",
+              "stem": "Cp measures:",
+              "options": [
+                "Process centering only",
+                "Potential capability: the specification width relative to the process spread",
+                "Actual capability including centering",
+                "Measurement error"
+              ],
+              "answer": 1,
+              "why": "Cp equals (USL minus LSL) divided by 6 sigma. It ignores where the mean sits, so a badly off-center process can still show a good Cp."
+            },
+            {
+              "id": "C9",
+              "stem": "A process has USL 10, LSL 2, mean 6.5 and standard deviation 1. What is Cpk?",
+              "options": [
+                "1.33",
+                "1.17",
+                "1.5",
+                "0.83"
+              ],
+              "answer": 1,
+              "why": "Cpk is the smaller of (10 minus 6.5) and (6.5 minus 2), divided by 3 sigma: 3.5 divided by 3, which is about 1.17."
+            },
+            {
+              "id": "C10",
+              "stem": "For the same process (USL 10, LSL 2, standard deviation 1), Cp is:",
+              "options": [
+                "1.33",
+                "1.17",
+                "2.0",
+                "1.0"
+              ],
+              "answer": 0,
+              "why": "Cp equals 8 divided by 6, which is about 1.33. It is higher than Cpk because the process is slightly off center."
+            },
+            {
+              "id": "C11",
+              "stem": "A centered process with Cpk of 1.0 produces approximately how many defects per million opportunities?",
+              "options": [
+                "3.4",
+                "233",
+                "2,700",
+                "66,800"
+              ],
+              "answer": 2,
+              "why": "Cpk of 1 means three sigma on each side, so about 0.135% beyond each limit, or 2,700 per million in total."
+            },
+            {
+              "id": "C12",
+              "stem": "Which condition must hold before Cp and Cpk are meaningful?",
+              "options": [
+                "The process is stable and the data are approximately normal",
+                "The sample contains at least five parts",
+                "The specification limits are one-sided",
+                "The process mean sits exactly at the target"
+              ],
+              "answer": 0,
+              "why": "Capability indices describe a predictable process. On an unstable process the variation estimate changes from moment to moment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
