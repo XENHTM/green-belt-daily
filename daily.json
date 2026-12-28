@@ -2,7 +2,7 @@
   "timezone": "Asia/Qatar",
   "perDay": 5,
   "start": "2026-12-28",
-  "round": 0,
+  "round": 1,
   "order": [
     "M17",
     "I1",
@@ -127,5 +127,5 @@
       ]
     }
   ],
-  "updated": "2026-12-28T18:00:36.723Z"
+  "updated": "2026-12-28T18:09:12.622Z"
 }
